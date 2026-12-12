@@ -1,0 +1,6 @@
+{
+  "name": "GAS Mesh Host",
+  "description": "Autonomous front-end build server, Linux VM hardening console, pre-flight verification pipeline, and dual-swarm runtime for the Generative Address System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
